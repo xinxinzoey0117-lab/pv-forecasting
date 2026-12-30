@@ -1,4 +1,5 @@
-"""Run python cleaning_audit.py from the repository. Diagnostic only."""
+"""核查负功率、跨年重复及异常筛查范围，输出诊断结果，不覆盖原始观测。"""
+
 from pathlib import Path
 import numpy as np
 import pandas as pd

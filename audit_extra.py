@@ -1,4 +1,5 @@
-"""Recompute quality counts and missing-value handling."""
+"""逐字段统计缺行、空值、越界和两类气象填补数量。"""
+
 import pandas as pd
 import numpy as np
 from prepare import sites

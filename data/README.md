@@ -1,5 +1,7 @@
 # 数据与许可
 
+[时间网格](grid.csv.gz) · [清洗核查](../cleaning_audit.py) · [字段统计](../results/field_audit.csv)
+
 - Chen 等，[Scientific Data 数据论文](https://doi.org/10.1038/s41597-022-01696-6)。
 - [Figshare 第4版，CC0](https://doi.org/10.6084/m9.figshare.17304221.v4)。
 - [作者原始场站表](https://github.com/Bob05757/Renewable-energy-generation-input-feature-variables-analysis/tree/efe508dfe76b33fe437e2e6d3274534b50cc2f37/data_original/solar_stations)。

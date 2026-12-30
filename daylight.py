@@ -1,4 +1,5 @@
-"""Rebuild cleaned columns from raw fields, then summarize 2019 station times."""
+"""从原始字段重建清洗结果，并按历史活跃时段汇总观测数量。"""
+
 from pathlib import Path
 import pandas as pd
 import numpy as np

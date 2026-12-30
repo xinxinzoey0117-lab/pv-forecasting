@@ -1,3 +1,5 @@
+"""将七站时间网格转换为特征矩阵、16 步预测目标及按时间划分的样本索引。"""
+
 import hashlib
 import os
 from pathlib import Path
