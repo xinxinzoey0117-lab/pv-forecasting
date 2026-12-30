@@ -56,7 +56,7 @@ def eda():
     med=base.transform('median').where(base.transform('count')>=10,f.groupby(['site','slot']).p.transform('median'))
     f['e']=f.p-med;f['act']=med>.02
     d=read('daily')
-    l,m,r=panels(['七站平均出力占比（%）','各月同时刻中位数（%）','各小时零出力占比（%）'])
+    l,m,r=panels(['七站平均归一化功率（%）','各月同时刻中位数（%）','各小时零功率记录占比（%）'])
     l.bar(np.arange(96)/4,d.high-d.low,bottom=d.low,width=.233,color=light)
     dots(l,np.arange(96)/4,d.mid)
     l.set(xticks=[0,6,12,18,24],xlabel='日内时刻（时）',ylim=(-3,78))
@@ -94,7 +94,7 @@ def eda():
     for row in same:dots(r,np.arange(1,15),row,'#CAD3D8')
     dots(r,np.arange(1,15),same.mean(0),red)
     r.set(xlabel='间隔（天）',xticks=[1,4,7,10,14]);finish(2)
-    l,m,r=panels(['站均秩相关系数','辐照度与出力密度','气象偏相关系数'],(1.24,1,1.13))
+    l,m,r=panels(['站均秩相关系数','辐照度与归一化功率','气象偏相关系数'],(1.24,1,1.13))
     labs='P G DNI GHI T RH AP'.split()
     x=np.mean([u['p g dni ghi temp rh pressure'.split()].corr(method='spearman') for _,u in active.groupby('site')],0)
     x[np.triu_indices(7,1)]=np.nan
@@ -181,7 +181,7 @@ def performance():
     m.set_ylabel('时距（分钟）')
     bars(r,['全天','1%','2%','5%','全活跃'],read('groups').query('group=="cut" and model=="GRU"').set_index('label').loc[['-1','0.01','0.02','0.05','all16']].rmse)
     finish(10)
-    l,m,r=panels(['三轮预测降幅（百分点）','同一目标窗出力（%）','重叠推送处理示意'])
+    l,m,r=panels(['三轮预测降幅（百分点）','目标时段归一化功率（%）','重叠推送处理示意'])
     ok,stack=ForecastArchive(load('ExtraTrees')).align(2,4,3)
     k=np.flatnonzero(ok&test&(a[:,2:7]>.02).all(1)&((-np.diff(y[:,2:7])).max(1)>=.10))[0]
     bars(l,['最新','前15分','前30分'],(-np.diff(stack[k],axis=1)).max(1)*100)
