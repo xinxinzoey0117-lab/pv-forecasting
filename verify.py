@@ -1,4 +1,4 @@
-"""Independent quick checks for the published tables, no training cache needed."""
+"""直接读取归档数据、图表及指标核对关键结果，无需重新训练。"""
 
 import hashlib
 from pathlib import Path

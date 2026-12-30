@@ -1,4 +1,4 @@
-"""Command-line entry for the isolated course project."""
+"""按阶段运行数据处理、训练、回测、绘图和测试，verify 可独立核验归档。"""
 
 import argparse
 import os

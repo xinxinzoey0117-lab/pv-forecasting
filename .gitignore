@@ -1,3 +1,4 @@
+# Local training cache and virtual environment
 out/
 .venv/
 __pycache__/
@@ -8,5 +9,6 @@ __pycache__/
 *.log
 identity.json
 *.zip
+# Keep the figure PDFs, exclude the personal report
 *.pdf
 !figures/*.pdf

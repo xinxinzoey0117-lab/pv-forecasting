@@ -1,6 +1,6 @@
 # 实验设计与复现指南
 
-[返回项目首页](../README.md) · [数据说明](../data/README.md) · [运行入口](../run.py) · [依赖版本](../requirements.txt)
+[返回项目首页](../README.md) · [数据说明](../data/README.md) · [运行入口](../run.py) · [依赖版本](../requirements.txt) · [单元测试](../tests/test_project.py)
 
 ## 运行顺序
 

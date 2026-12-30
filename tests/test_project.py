@@ -1,3 +1,5 @@
+"""核对时间边界、预测对齐、模型输入和骤降事件计数。"""
+
 import unittest
 
 import numpy as np
