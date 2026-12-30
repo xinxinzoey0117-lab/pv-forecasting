@@ -1,4 +1,4 @@
-"""Comparable paths, paired calendar blocks and subgroup diagnostics."""
+"""在共同预测目标上比较误差，按电站、时段和近期波动水平分组。"""
 
 from pathlib import Path
 

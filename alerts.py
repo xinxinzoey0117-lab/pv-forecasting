@@ -1,4 +1,4 @@
-"""Align forecast vintages, tune on March, score windows and distinct drops."""
+"""对齐不同起报轮次，以三月数据确定阈值，分别评价预警窗口和实际事件。"""
 
 from pathlib import Path
 

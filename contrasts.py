@@ -1,4 +1,5 @@
-"""Paired calendar-block intervals for baseline improvements and contrasts."""
+"""按共同日期分块重采样，估计模型间误差差异的配对区间。"""
+
 import numpy as np
 import pandas as pd
 from metrics import z, test, a, s, y, v, day, load, i

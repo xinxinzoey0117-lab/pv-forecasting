@@ -1,3 +1,5 @@
+"""计算站均预测误差，按目标时间对齐预报并选择报警阈值。"""
+
 import numpy as np
 
 from prepare import out, sites

@@ -1,4 +1,4 @@
-"""Window and seed checks. Use the same full-history eligible rows for all lengths."""
+"""固定历史记录完整的起报样本，比较不同序列长度和随机种子。"""
 
 import numpy as np
 import pandas as pd
