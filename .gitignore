@@ -1,0 +1,12 @@
+out/
+.venv/
+__pycache__/
+*.pyc
+*.pt
+*.npy
+*.npz
+*.log
+identity.json
+*.zip
+*.pdf
+!figures/*.pdf
