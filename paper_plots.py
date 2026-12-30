@@ -1,4 +1,5 @@
-"""Paper figures. No joined curves, axes or reference rules. Requires run.py score and eda."""
+"""根据样本、回测预测及结果表生成报告图 1 至 12 的 PNG 和 PDF 文件。"""
+
 from pathlib import Path
 import numpy as np
 import pandas as pd

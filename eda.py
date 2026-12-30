@@ -1,4 +1,4 @@
-"""Quality audit and training-period descriptions only."""
+"""汇总训练期的功率分布、气象关联和分组骤降率，供探索图表使用。"""
 
 import numpy as np
 import pandas as pd

@@ -1,3 +1,5 @@
+"""设置中文字体、绘图配色及图形导出参数。"""
+
 from pathlib import Path
 
 import matplotlib as mpl
