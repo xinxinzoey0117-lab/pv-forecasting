@@ -1,3 +1,5 @@
+"""改变 GRU 输入序列长度或随机种子，分别复核预测误差。"""
+
 from train import neural
 
 if __name__ == "__main__":

@@ -1,4 +1,4 @@
-"""Stability check of frozen configurations, separate from primary selection."""
+"""固定验证期选定的配置，比较不同随机种子下的回测表现。"""
 
 import sys
 

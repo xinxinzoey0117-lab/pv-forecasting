@@ -1,4 +1,4 @@
-"""CPU training. Only validation scores are used for selection."""
+"""用训练期样本拟合序列模型，按验证期站均误差选择配置。"""
 
 import sys
 import time

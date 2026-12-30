@@ -1,4 +1,4 @@
-"""Fit historical-sequence ridge with batched sufficient statistics, without materializing full design."""
+"""分批累积矩阵统计量，拟合使用历史序列的岭回归模型。"""
 
 import numpy as np
 import pandas as pd

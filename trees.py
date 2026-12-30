@@ -1,4 +1,4 @@
-"""Shared-design regression, feature removals and direct event benchmark."""
+"""在相同特征上拟合岭回归、极端随机树回归与分类模型，并分组移除特征。"""
 
 import time
 
